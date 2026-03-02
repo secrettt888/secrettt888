@@ -1,6 +1,6 @@
 # Hi there, I'm Cristiana ⚡
 
-🎓 **Applied Electronics Student** at the **Faculty of Electronics, Telecommunications and Information Technology (ETTI)** | **University POLITEHNICA Bucharest**
+🎓 **Applied Electronics Student** at the **Faculty of Electronics, Telecommunications and Information Technology (ETTI)** | **University of POLITEHNICA Bucharest**
 
 I am passionate about the intersection of hardware and software. My expertise lies in designing bare-metal embedded systems, verifying complex hardware architectures, and bringing circuits to life through low-level programming and PCB design. Whether I am writing Assembly for a microcontroller or running simulations for custom hardware, I love understanding how things work from the silicon up.
 
